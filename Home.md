@@ -5,3 +5,4 @@ Classes and methods
 * Solve.java
 * Corner.java
 * Edge.java
+* *deprecated* Cube.java
