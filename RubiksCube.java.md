@@ -1,5 +1,3 @@
-## RubiksCube.java
-
 Emulates a Rubik's Cube as 6 separate faces. Scramble optional.
 
 ### Constructors
