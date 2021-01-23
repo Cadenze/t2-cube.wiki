@@ -5,5 +5,10 @@ There are two general ways to describe a Rubik's Cube in code. The first is to t
 The positions for corners are defined by the following rules:
 1. Corners are counted with white facing top side.
 2. In a solved state, the position that the WHITE_BLUE_RED edge occupies is 0.
-3. Corners with a white side is counted incrementally counterclockwise.
+3. Corners with a white side are counted incrementally counterclockwise.
 4. Replace white with yellow to obtain the order of the last 4 corners.
+
+The positions for edges are defined by the following rules:
+1. Edges are counted with white facing top side.
+2. In a solved state, the position that the WHITE_RED edge occupies is 0.
+3. Edges with a white side are counted incrementally counterclockwise
