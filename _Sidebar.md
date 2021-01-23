@@ -1,3 +1,7 @@
 Home
 
-Files
+Files & Documentation
+- RubiksCube
+- Solve
+- Corner
+- Edge
