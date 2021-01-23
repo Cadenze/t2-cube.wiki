@@ -11,4 +11,6 @@ The positions for corners are defined by the following rules:
 The positions for edges are defined by the following rules:
 1. Edges are counted with white facing top side.
 2. In a solved state, the position that the WHITE_RED edge occupies is 0.
-3. Edges with a white side are counted incrementally counterclockwise
+3. Edges with a white side are counted incrementally counterclockwise.
+4. The second layer, starting with RED_BLUE are then counted incrementally counterclockwise.
+5. Replace white with yellow to obtain the order of the last 4 edges.
