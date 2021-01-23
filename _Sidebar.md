@@ -1,7 +1,7 @@
-Home
+[Home](https://github.com/Cadenze/t2-cube/wiki/)
 
 Files & Documentation
-- RubiksCube
+- [RubiksCube.java](https://github.com/Cadenze/t2-cube/wiki/)
 - Solve
 - Corner
 - Edge
