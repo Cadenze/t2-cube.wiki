@@ -36,11 +36,22 @@ Solves a cube using the CFOP method, otherwise known as the Fridrich method.
 
 `OLL()` stores the state of the cube pre-OLL.
 
+* *String* `alignment(int spin, int position)` aligns the the top layer based on a given spin and final position.
+* *String* `alignment(int spin0, int spin1, int spin2)` aligns the top layer based on given spins in positions 0, 1, & 2.
+* *String* `alignment(boolean parity, int secondPos)` aligns the top layer based on given duplicate parity and the final position for "latter" edge.
 * *boolean* `consecutiveDuplicates()` checks whether the next 3 spins have duplicated consecutively (i.e. 112, 122).
 * *int* `consecutiveSpins()` returns the next three spins.
 * *boolean* `consecutiveTrues()` checks whether the two true parities are next to each other (i.e. L case).
 * *boolean* `consecutiveZeroes()` checks whether the two spin 0s are next to each other.
+* *boolean* `doubleExistence()` checks whether there exists a true-0 double.
+* *int* `edgeSpin()` returns the spins of the corners in the same positions as the true parities.
+* *int* `findOnlySpin(int spin)` returns the position of the only corner of given spin.
+* *int*[] `findTrue()` returns the position(s) of edges that have true parity.
+* *int*[] `findZero()` returns the position(s) of corners that have spin 0.
+* *int* `getTrues()` returns the number of true parities.
+* *int* `getZeroes()` returns the number of spin 0s.
 * *int* `nextSpin()` returns the spin of the corner after the corner with spin 0.
 * *int* `relativePosition()` returns the delta position between the second true parity and the (second) spin 0.
-* *int* `spinsAfterDouble()` 
+* *int* `spinAfter1()` returns the spin of the corner after the corner with spin 1.
+* *int* `spinsAfterDouble()` returns the spins of the two corners after a true-0 double.
 * *int* `unaccompaniedSpin()` for cases with two true parities, one "accompanied" by a spin 0 in the same position; returns the other spin.
