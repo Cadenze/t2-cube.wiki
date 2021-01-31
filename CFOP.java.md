@@ -55,3 +55,22 @@ Solves a cube using the CFOP method, otherwise known as the Fridrich method.
 * *int* `spinAfter1()` returns the spin of the corner after the corner with spin 1.
 * *int* `spinsAfterDouble()` returns the spins of the two corners after a true-0 double.
 * *int* `unaccompaniedSpin()` for cases with two true parities, one "accompanied" by a spin 0 in the same position; returns the other spin.
+
+### PLL
+
+`PLL()` stores the state of the cube pre-PLL.
+
+* *String* `alignment(int identifier, int position)` aligns the top layer based on the final position of the pattern.
+* *int* `code()` encodes the pattern of all 4 sides.
+* *int* `codeSides(int face)` encodes the pattern of the remaining 3 sides.
+* *int* `colourIntoNumber(String colour)` returns the colour of a side as a number.
+* *int* `findLeftPair()` finds the side which has its left and centre with the same colour.
+* *int* `findRightPair()` finds the side which has its centre and right with the same colour.
+* *int* `findSkipPair()` finds the side which has its left and right with the same colour.
+* *int* `findTriple()` finds the side which has three of the same colour.
+* *boolean* `isLeftPair(int face)` checks whether a side has two of the same colour on the left and centre.
+* *boolean* `isRightPair(int face)` checks whether a side has two of the same colour on the centre and right.
+* *boolean* `isSkipPair(int face)` checks whether a side has two of the same colour on the left and right.
+* *boolean* `isTriple(int face)` checks whether a side has three of the same colour.
+* *int* `patternEncode(int face)` returns a triple as 1, a skip pair as 2, a left pair as 3, and a right pair as 4.
+* *String* `perm(int code)` returns the PLL case.
