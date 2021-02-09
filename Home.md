@@ -22,11 +22,11 @@ We aim to be able to compare and contrast the common speedcubing methods not onl
 * Metric
     - ~~QTM, HTM, STM~~
     - Empirical
-    - Deduction Factor
+    - ~~Deduction Factor~~
 * ~~Emulation~~
 * ~~Solve~~
     - ~~CFOP~~
-    - Roux
+    - ~~Roux~~
     - ZZ(?)
 * ~~Mass solve~~
 * Statistics
